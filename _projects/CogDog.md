@@ -7,6 +7,22 @@ image: /assets/images/rumorsSMpic.png
 category: beyond
 ---
 
+### *Vampire Lesbians of Sodom* by Charles Busch
+*Fall 2026 · Role: Stage Manager*
+
+<div class="photo-row">
+  <figure>
+    <img src="{{ '/assets/images/vlos-cast-crew.jpg' | relative_url }}" alt="The Vampire Lesbians of Sodom cast and crew posing together in the Alternatives Library">
+    <figcaption>The cast and crew together.</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/assets/images/vlos-pose.jpg' | relative_url }}" alt="Ava and the director of Vampire Lesbians of Sodom posing before the second night's performance">
+    <figcaption>The director and I before night 2.</figcaption>
+  </figure>
+</div>
+
+---
+
 ### *Arcadia* by Tom Stoppard
 *Spring 2026 · Role: Assistant Director & Stage Manager*
 

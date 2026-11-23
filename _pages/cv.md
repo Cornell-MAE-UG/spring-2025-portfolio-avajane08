@@ -7,9 +7,9 @@ permalink: /cv/
 <div class="cv" markdown="1">
 ## Curriculum Vitae
 
-[Download my CV]({{ "/assets/Resume-Aug-2026.pdf" | relative_url }}) in PDF format.
+[Download my CV]({{ "/assets/Resume-Nov-2026.pdf" | relative_url }}) in PDF format.
 
-**Email:** [ajf245@cornell.edu](mailto:ajf245@cornell.edu) | | | **Phone:** +1(716)770-5359
+**Email:** [ajf245@cornell.edu](mailto:ajf245@cornell.edu) | | | **Phone:** +1(716)770-5359 | | | [LinkedIn](https://www.linkedin.com/in/ava-farkash-7a850a230/)
 
 ---
 
@@ -21,7 +21,8 @@ Engineering student with a strong foundation in understanding our physical world
 #### Education
 - **Cornell University**  
   *Bachelor of Science in Mechanical Engineering*  
-  GPA: 2.93/4.0 | Graduation: May, 2027
+  GPA: 2.93/4.0 | Graduation: May, 2027  
+  *Relevant Courses:* Statics and Mechanics, Dynamics, Fluid Mechanics, Mechanics of Engineering Materials, System Dynamics, Heat Transfer, Mechatronics, Aeronautics, Spaceflight Mechanics, Flight Dynamics
 
 - **Nichols High School**  
   *High School Diploma*  
@@ -30,7 +31,7 @@ Engineering student with a strong foundation in understanding our physical world
 ---
 
 #### Skills
-- **Software:** Inventor, AutoCAD, Autodesk Fusion 360, SolidWorks, Onshape, Procore, XFLR5, ANSYS, Blender
+- **Software:** Inventor, AutoCAD, Autodesk Fusion 360, SolidWorks, Onshape, Procore, XFLR5, ANSYS, Blender, Microsoft Office
 - **Programming:** Basic Python, Basic MATLAB  
 - **Tools:** Machine Shop and hand Power Tools, 3D Printing (Bambu Labs, Elegoo Centauri Carbon), Red Apron Trained (Emerson Manufacturing Lab at Cornell University)
 
@@ -84,18 +85,43 @@ Engineering student with a strong foundation in understanding our physical world
   - Strengthened my ability to use and understand Ansys  
   - Improved my time management skills; this was a pretty long project and I completed it over about a week
 
+
+- **Arduino Competition Robot - MAE 3780**:  
+  *Strategized, designed, constructed, and coded an 8x8 inch Arduino Uno robot in a team of three to collect blocks, then competed in the end of year class competition with over sixty teams. Completed April-May 2026.*  
+  - Learned to work within a small budget and delegate tasks to team members  
+  - Contributed heavily to the mechanical design, including the L-shaped collection arm  
+
+
+- **Towed Sensor Winch - DBF**:  
+  *Designed and CADed (SolidWorks), prototyped, tested, and constructed a motor powered winch system to deploy, tow, and retract a 12.5 lb sensor 9 ft under the competition plane. Part of the 26-27 season.*  
+  - Took the system from CAD through prototyping, testing, and construction  
+
+
+- **Spring-Launched Glider - MAE 3050**:  
+  *Designing and building a balsa glider in Fusion 360 with a team of three. The glider is launched by a spring-based launcher from the Duffield Hall balcony and must stay airborne as long as possible before flying out of a 20 m range, ending in a class competition. October 2026 - Current.*  
+  - In charge of the team's CAD assembly in Fusion 360  
+  - Presented CAD and calculations (airspeed, Reynolds number, tail coefficients, static margin) at two design reviews and built a glider for the November test flight  
+  - Designed within a fixed set of provided materials (balsa, spruce, tissue paper)  
+
+
+- **Custom Wind Turbine Blades - MAE 4272**:  
+  *Designed a set of custom 6 inch NACA 8412 blades in Fusion 360 to demonstrate wind power generation with an increase in positive camber compared to given test data. October 2026 - Current.*  
+  - Wind tunnel tested the blades and presented our findings  
+  - Worked in a team of four  
+
 ---
 
 #### Work Experience
 - **Rigidized Metals - Engineering Intern**  
   June, 2026 - August, 2026   
-  - Developed a custom roll creation process using Inventor, AutoCAD, and Blender
-  - Learned to use a digital optical laser profilometer to collect dimensional data for company's texture catalogue
-  - Redesigned and constructed a deflection testing rig to test various textured metal samples for company documentation
+  - Created the first repeatable method for custom pattern modeling using Blender, Inventor, and AutoCAD, enabling the company to digitally create textures with high precision and detail
+  - Built a deflection testing rig to test the most popular textures across six gauges; presented findings to the Director of Engineering
+  - Learned to use an optical profilometer to start a detailed catalogue of Rigidized® textures
 
 - **Arc Building Partners - Field Operations Intern**  
   June, 2025 - August, 2025  
-  - Created a closeout documentation organizational system for local Art Museum   
+  - Designed and implemented a hard drive system to archive thousands of closeout documents for the Buffalo AKG Art Museum project; presented its structure and usage guidelines to the Director of Facilities, Planning, and Management   
+  - Shadowed project engineers, head safety officers, and project superintendents at various sites   
   - Learned and utilized construction management software to help with starting paperwork for new projects (Procore) 
 
 - **Special Events Crew - Performing Media Arts Department - Crew Member**  
@@ -124,9 +150,10 @@ Engineering student with a strong foundation in understanding our physical world
 
 #### Extracurricular Activities
 - Member of CU Design Build Fly  
+  - Mechanical Sub-team Co-Lead, August 2026 - Current  
   - Safety Officer & Recruitment Chair (joint role), April 2026 - Current
 - Member of Cog Dog Theater Troupe  
-  - Technical Director, Fall 2025 - Fall 2026  
+  - Technical Director, Fall 2025 - Current  
   - Assistant Technical Director, Fall 2024 - Spring 2025
 - Volunteer for Guiding Eyes for the Blind
 
