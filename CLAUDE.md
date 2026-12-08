@@ -56,6 +56,7 @@ show_hero: true                     # optional: also show the image floated at t
   </div>
   ```
 - Two PDFs side by side: wrap two `<div class="pdf-col">` (each with an `<h3>` and the iframe) in `<div class="pdf-row">`. It widens past the 600px column and stacks on narrow screens.
+- Photo rows: `<div class="photo-row">` with `<figure><img><figcaption>` children (2 per row; add `three` for 3 per row, or `wide` to let a 2-photo row grow past the 600px column, up to 1000px).
 - Side photos on a project page use `<figure class="side-image"><img src="{{ '/assets/images/x.jpg' | relative_url }}" alt="..."></figure>` placed right after a `###` heading. They float beside the text and alternate on their own (1st right, 2nd left, and so on), so just add figures in order.
 - YouTube embeds use a standard `<iframe>` from the share dialog.
 - Use plain hyphens in new filenames. Avoid spaces and parentheses in asset names.

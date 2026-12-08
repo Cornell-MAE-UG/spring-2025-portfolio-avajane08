@@ -325,6 +325,19 @@ footer a {
   flex-basis: calc(33.333% - 0.5rem);
 }
 
+/* Add "wide" to let a row grow past the 600px text column: <div class="photo-row wide"> */
+.photo-row.wide {
+  width: min(1000px, calc(100vw - 2rem));
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  gap: 1.25rem;
+}
+
+.photo-row.wide figure {
+  flex-basis: calc(50% - 0.625rem);
+}
+
 @media (max-width: 480px) {
   .photo-row figure {
     flex-basis: 100%;
@@ -333,5 +346,203 @@ footer a {
   .photo-row.three figure {
     flex-basis: calc(50% - 0.4rem);
   }
+
+  .photo-row.wide figure {
+    flex-basis: 100%;
+  }
 }
 
+
+/* Long-form essay pages: <div class="essay" markdown="1"> ... </div>
+   Breaks out of the 600px .container to use most of the page width. */
+.essay {
+  width: min(1200px, calc(100vw - 4rem));
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 1.1rem;
+  line-height: 1.65;
+}
+
+.essay p {
+  margin: 0 0 1.1rem;
+}
+
+.essay h2 {
+  margin: 2.75rem 0 1rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 2px solid #c5cad6;
+  font-size: 1.6rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.essay h2:first-child {
+  margin-top: 0.5rem;
+}
+
+.essay h3 {
+  margin: 2rem 0 0.75rem;
+  font-size: 1.35rem;
+  color: #1c2842;
+}
+
+.essay ul,
+.essay ol {
+  margin: 0 0 1.25rem;
+  padding-left: 1.5rem;
+}
+
+.essay li {
+  margin-bottom: 0.6rem;
+}
+
+.essay table {
+  width: 100%;
+  margin: 1rem 0 1.5rem;
+  border-collapse: collapse;
+  font-size: 1rem;
+  display: table;
+}
+
+.essay th,
+.essay td {
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #c5cad6;
+  text-align: left;
+  vertical-align: top;
+}
+
+.essay th {
+  background: #eef0f5;
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .essay {
+    width: calc(100vw - 2rem);
+    font-size: 1rem;
+  }
+
+  .essay table {
+    display: block;
+    overflow-x: auto;
+  }
+}
+
+/* Text beside media (e.g. write-up on the left, PDF on the right):
+   <div class="split-row" markdown="1"><div class="split-text" markdown="1">...</div><div class="split-media">...</div></div>
+   Breaks out of the 600px .container; stacks on narrow screens. */
+.split-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 2rem;
+  width: min(1200px, calc(100vw - 2rem));
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  margin: 0 0 2rem;
+}
+
+.split-text {
+  flex: 1 1 40%;
+  min-width: 0;
+}
+
+.split-media {
+  flex: 1 1 60%;
+  min-width: 0;
+}
+
+.split-text h3,
+.split-media h3 {
+  margin-top: 0;
+}
+
+/* Add "even" for two equal columns: <div class="split-row even" markdown="1"> */
+.split-row.even > .split-text,
+.split-row.even > .split-media {
+  flex-basis: 50%;
+}
+
+/* Photo rows inside a split column: tighter top margin under the column heading */
+.split-row .photo-row {
+  margin-top: 0.75rem;
+}
+
+.split-media iframe {
+  border: 0;
+  display: block;
+}
+
+@media (max-width: 900px) {
+  .split-row {
+    flex-direction: column;
+  }
+}
+
+/* Equal-height photos: <div class="photo-row fit">, each <figure style="--ar: W/H;"> (image width / height).
+   Widths come out proportional to aspect ratio, so every photo in the row is the same height. */
+.photo-row.fit {
+  flex-wrap: nowrap;
+}
+
+.photo-row.fit figure {
+  flex: var(--ar, 1) 1 0;
+  min-width: 0;
+}
+
+/* Two photos stacked in one half of a photo row: <div class="photo-stack"><figure>...</figure><figure>...</figure></div> */
+.photo-stack {
+  flex: 0 1 calc(50% - 0.4rem);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.photo-stack figure {
+  margin: 0;
+}
+
+@media (max-width: 480px) {
+  .photo-row.fit {
+    flex-wrap: wrap;
+  }
+
+  .photo-row.fit figure,
+  .photo-stack {
+    flex: 1 1 100%;
+  }
+}
+
+/* Center one photo vertically against taller neighbors in a photo row: <figure class="v-center"> */
+.photo-row figure.v-center {
+  align-self: center;
+}
+
+/* Add "full" for a 2-per-row photo grid up to 1200px wide, with a lone photo centered:
+   <div class="photo-row full"> (combine with "fit" for equal-height photos) */
+.photo-row.full {
+  width: min(1200px, calc(100vw - 2rem));
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  justify-content: center;
+  gap: 1.25rem;
+  margin: 1rem 0 1.5rem;
+}
+
+.photo-row.full figure {
+  flex-basis: calc(50% - 0.625rem);
+}
+
+.photo-row.full.fit figure {
+  flex: var(--ar, 1) 1 0;
+}
+
+@media (max-width: 480px) {
+  .photo-row.full figure,
+  .photo-row.full.fit figure {
+    flex: 1 1 100%;
+  }
+}

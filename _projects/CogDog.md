@@ -7,6 +7,13 @@ image: /assets/images/rumorsSMpic.png
 category: beyond
 ---
 
+### *Clue*
+*Spring 2027 (upcoming) · Role: Stage Manager*
+
+Coming up next semester! Photos will be added after the show.
+
+---
+
 ### *Vampire Lesbians of Sodom* by Charles Busch
 *Fall 2026 · Role: Stage Manager*
 

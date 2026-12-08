@@ -22,10 +22,44 @@ The project runs in two design-and-build rounds. For the first design review, we
 
 I was in charge of our team's CAD assembly in Fusion 360.
 
-<img src="{{ '/assets/images/mae3050-glider-cad-iso.png' | relative_url }}" alt="Isometric view of the Fusion 360 glider assembly showing airfoil ribs along the wing and tail spars and the fuselage boom" width="600">
-<p class="photo-caption">Isometric view of the assembly, showing the wing and tail ribs on their spars.</p>
+<div class="photo-row wide">
+  <figure>
+    <img src="{{ '/assets/images/mae3050-glider-cad-iso.png' | relative_url }}" alt="Isometric view of the Fusion 360 glider assembly showing airfoil ribs along the wing and tail spars and the fuselage boom">
+    <figcaption>Isometric view of the assembly, showing the wing and tail ribs on their spars.</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/assets/images/mae3050-glider-cad-top.png' | relative_url }}" alt="Top view of the Fusion 360 glider assembly showing the wing, fuselage boom and horizontal tail">
+    <figcaption>Top view of the assembly.</figcaption>
+  </figure>
+</div>
 
-<img src="{{ '/assets/images/mae3050-glider-cad-top.png' | relative_url }}" alt="Top view of the Fusion 360 glider assembly showing the wing, fuselage boom and horizontal tail" width="600">
-<p class="photo-caption">Top view of the assembly.</p>
+### Competition Glider
+
+I constructed our glider's tail assembly.
+
+<div class="photo-row wide">
+  <figure style="flex-basis: 100%;">
+    <img src="{{ '/assets/images/mae3050-competition-glider-top.jpg' | relative_url }}" alt="Top view of the competition glider on a table: a long tissue-covered wing with marked rib lines, a spruce fuselage stick with blue modeling clay at the nose, and a tissue-covered horizontal and vertical tail">
+    <figcaption>Top view of our competition glider.</figcaption>
+  </figure>
+</div>
+
+<div class="photo-row wide">
+  <figure>
+    <img src="{{ '/assets/images/mae3050-competition-tail-rear.jpg' | relative_url }}" alt="Rear view of the glider's tail showing the vertical stabilizer standing on the tissue-covered horizontal stabilizer">
+    <figcaption>The tail, viewed from behind.</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/assets/images/mae3050-competition-tail-angle.jpg' | relative_url }}" alt="Angled view of the glider's tail where the vertical and horizontal stabilizers meet the spruce fuselage stick">
+    <figcaption>The tail from an angle, where it joins the fuselage.</figcaption>
+  </figure>
+</div>
+
+<div class="photo-row wide">
+  <figure>
+    <img src="{{ '/assets/images/mae3050-competition-launch.jpg' | relative_url }}" alt="A glider being launched from the second-floor balcony of the Duffield Hall atrium while classmates watch from the balcony and the atrium floor">
+    <figcaption>Launching from the Duffield Hall balcony at the competition.</figcaption>
+  </figure>
+</div>
 
 This project is ongoing, and this page will be updated with our design and competition results!
